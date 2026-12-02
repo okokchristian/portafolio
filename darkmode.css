@@ -1,32 +1,31 @@
 :root {
-  --primary: #007bff;
-  --bg-color: #e9eaf0;
-  --text-main: #111111;
-  --text-muted: #555555;
-  --card-bg: rgba(120, 120, 120, 0.08);
-  --border-card: rgba(0, 0, 0, 0.1);
-  --footer-bg: #dcdfea;
-  --form-input-bg: #ececef;
-  --form-focus-bg: #cecfd2;
-  --btn-bg: #111111;
-  --btn-text: #ffffff;
-  --navbar-bg: #e9eaf0;
-    --project-bg: #01010111;
-
+  --primary: #9C4A2E;
+  --bg-color: #e1dfdb;
+  --text-main: #201E1A;
+  --text-muted: #5C564B;
+  --card-bg: rgba(32, 30, 26, 0.05);
+  --border-card: rgba(32, 30, 26, 0.12);
+  --footer-bg: #d2d1cf;
+  --form-input-bg: #F7F3EA;
+  --form-focus-bg: #FFFFFF;
+  --btn-bg: #201E1A;
+  --btn-text: #FFFFFF;
+  --navbar-bg: #F1EBDD;
+  --project-bg: #01010111;
 }
 
 body.dark-theme {
-  --bg-color: #1c1e26;
-  --text-main: #f3f3f6;
-  --text-muted: #a0a0aa;
-  --card-bg: rgba(255, 255, 255, 0.06);
-  --border-card: rgba(255, 255, 255, 0.1);
-  --footer-bg: #23252d;
-  --form-input-bg: #2a2c35;
-  --form-focus-bg: #33353f;
-  --btn-bg: #f3f3f6;
-  --btn-text: #1c1e26;
-  --navbar-bg: #23252d;
-    --project-bg: #01010111;
-
+  --primary: #D9714A;
+  --bg-color: #201E1A;
+  --text-main: #F1EBDD;
+  --text-muted: #A8A094;
+  --card-bg: rgba(241, 235, 221, 0.06);
+  --border-card: rgba(241, 235, 221, 0.12);
+  --footer-bg: #2A2723;
+  --form-input-bg: #34312C;
+  --form-focus-bg: #3E3A34;
+  --btn-bg: #F1EBDD;
+  --btn-text: #201E1A;
+  --navbar-bg: #2A2723;
+  --project-bg: #01010111;
 }

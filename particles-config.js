@@ -4,7 +4,7 @@ particlesJS("particles-js", {
       value: 50
     },
     color: {
-      value: "#007bff"
+      value: "#B85C3C"
     },
     shape: {
       type: "circle"
@@ -20,12 +20,12 @@ particlesJS("particles-js", {
       speed: 1
     },
     line_linked: {
-      enable: true,
-      distance: 120,
-      color: "#007bff",
-      opacity: 0.3,
-      width: 1
-    }
+  enable: true,
+  distance: 120,
+  color: "#B85C3C",
+  opacity: 0.3,
+  width: 1
+}
   },
   interactivity: {
     events: {

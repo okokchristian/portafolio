@@ -1,34 +1,34 @@
 :root {
-  --primary: #007bff;
-  --bg-color: #e9eaf0;
-  --text-main: #111111;
-  --text-muted: #555555;
-  --card-bg: rgba(120, 120, 120, 0.08);
-  --border-card: rgba(0, 0, 0, 0.1);
-  --footer-bg: #dcdfea;
-  --form-input-bg: #ececef;
-  --form-focus-bg: #cecfd2;
-  --btn-bg: #111111;
-  --btn-text: #ffffff;
-  --project-bg: #ff4d4d;
-  --navbar-bg: #e9eaf0;
+  --primary: #9C4A2E;              /* óxido del logo */
+  --bg-color: #e1dfdb;
+  --text-main: #201E1A;            /* tinta */
+  --text-muted: #5C564B;
+  --card-bg: rgba(32, 30, 26, 0.05);
+  --border-card: rgba(32, 30, 26, 0.12);
+  --footer-bg: #e1dfdb;
+  --form-input-bg: #F7F3EA;
+  --form-focus-bg: #FFFFFF;
+  --btn-bg: #201E1A;
+  --btn-text: #FFFFFF;
+  --project-bg: rgba(156, 74, 46, 0.12);
+  --navbar-bg: #F1EBDD;
 }
 
 body.dark-theme {
-  --bg-color: #1c1e26;
-  --text-main: #f3f3f6;
-  --text-muted: #a0a0aa;
-  --card-bg: rgba(255, 255, 255, 0.06);
-  --border-card: rgba(255, 255, 255, 0.1);
-  --footer-bg: #23252d;
-  --form-input-bg: #2a2c35;
-  --form-focus-bg: #33353f;
-  --btn-bg: #f3f3f6;
-  --btn-text: #1c1e26;
---project-bg: rgba(255, 77, 77, 0.15);  
---navbar-bg: #23252d;
+  --primary: #D9714A;              /* óxido más claro para fondo oscuro */
+  --bg-color: #201E1A;
+  --text-main: #F1EBDD;
+  --text-muted: #A8A094;
+  --card-bg: rgba(241, 235, 221, 0.06);
+  --border-card: rgba(241, 235, 221, 0.12);
+  --footer-bg: #2A2723;
+  --form-input-bg: #34312C;
+  --form-focus-bg: #3E3A34;
+  --btn-bg: #F1EBDD;
+  --btn-text: #201E1A;
+  --project-bg: rgba(217, 113, 74, 0.15);
+  --navbar-bg: #2A2723;
 }
-
 * {
   margin: 0;
   padding: 0;
@@ -372,36 +372,31 @@ header {
   transform: translateY(-2px);
 }
 
-.about-photo-wrapper {
-  display: flex;
-  justify-content: center;
-  margin: 2.5rem 0 3rem;
-  position: relative;
-  z-index: 1;
-}
-
 .about-photo {
   width: 180px;
   height: 180px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #3b82f6; /* ajustá al azul de tu logo CQ */
-  box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.1),
+  border: 3px solid var(--primary);
+  box-shadow: 0 0 0 6px rgba(156, 74, 46, 0.12),
               0 8px 24px rgba(0, 0, 0, 0.15);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .about-photo:hover {
   transform: scale(1.04);
-  box-shadow: 0 0 0 8px rgba(59, 130, 246, 0.15),
-            0 12px 32px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 0 0 8px rgba(156, 74, 46, 0.18),
+              0 12px 32px rgba(0, 0, 0, 0.12);
 }
 
-/* Dark mode: si tu darkmode.css usa una clase body.dark o similar */
-body.dark .about-photo {
-  border-color: #60a5fa;
-  box-shadow: 0 0 0 6px rgba(96, 165, 250, 0.15),
+body.dark-theme .about-photo {
+  box-shadow: 0 0 0 6px rgba(217, 113, 74, 0.18),
               0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .about-photo:hover {
+  box-shadow: 0 0 0 8px rgba(217, 113, 74, 0.25),
+              0 12px 32px rgba(0, 0, 0, 0.4);
 }
 
 @media (max-width: 480px) {
